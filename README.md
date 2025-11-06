@@ -3,26 +3,7 @@
 This repository contains all practical programs, documents, and experiments for **Laboratory Practice IV (LP4)**.  
 It includes practicals from **Cyber Security & Digital Forensics (CSDF)** and **Software Testing & Quality Assurance (STQA)**.
 
----
 
-## 📁 Repository Structure
-
-```
-LP4/
-│
-├── CSDF/
-│   ├── 01_Email_Tracking_and_Header_Analysis.py
-│   ├── 02_CAPTCHA_Generation_and_Verification.py
-│   ├── 03_Missing_Experiment.txt
-│   ├── 04_Log_Capturing_and_Event_Correlation.py
-│   ├── 05_Honeypot_Study_Report.pdf
-│
-└── STQA/
-    ├── 01_Gmail_Login_Test_Scenarios.docx
-    ├── 02_Gmail_Inbox_Test_Scenarios.docx
-    ├── 03_Missing_Experiment.txt
-    └── 04_Software_Requirement_Specification.docx
-```
 
 ---
 
@@ -60,7 +41,7 @@ LP4/
 ## 👨‍💻 Author
 **Satyam Kishore Gawali**  
 🎓 B.E. Computer Engineering — *Shatabdi Institute of Engineering and Research, Nashik*  
-📧 [satyamgawali800@gmail.com](mailto:satyamgawali800@gmail.com)
+📧 [satyamgawali.sg@gmail.com](mailto:satyamgawali.sg@gmail.com)
 
 ---
 
