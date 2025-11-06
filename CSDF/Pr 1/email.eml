@@ -1,0 +1,680 @@
+Delivered-To: aboligaikwad9579@gmail.com
+Received: by 2002:a05:7208:b0cc:b0:bc:61:2334 with SMTP id d12csp339822rbb;
+        Tue, 7 Oct 2025 07:34:52 -0700 (PDT)
+X-Google-Smtp-Source: AGHT+IH3slk+rNNkO1vOkGn/ZSqOU6fBeoLoiu0RbBQOB+sj+G21QQI6qHhoPLSoUTL+hoXjorpI
+X-Received: by 2002:a05:6512:12c9:b0:55f:4ac2:a58c with SMTP id 2adb3069b0e04-58cb9b307b0mr4886341e87.22.1759847691869;
+        Tue, 07 Oct 2025 07:34:51 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1759847691; cv=none;
+        d=google.com; s=arc-20240605;
+        b=UsNHytyAmWO1ELErcyWkJPXbLcL0nzRN7/obpj6Wqs7HQhVM5GO21UL1yg7VsZ0DzM
+         C5cBORJSWNqQZzxYU/f9Zv0UhTZXHuhJ4sP1wqCjNuI+QG2HwfcuAaXuKhf8Z9cd8uPu
+         TjkMcD2Xw1StNAiKFx2SeL4KLjXkrEufX7Am4sODivJP/aVzqMLiLD5mJxRc7emXIJIl
+         02AFUfCfWnmJPP5uTWzUoS8qw5waOw2mMPbscNOoSSVllMk1O79b0gJaq/dyMYrEWMS3
+         MIHjwIsnd//7Ly/CCZ5dIJOts8g+Zed5m6oJkBXD931AX8KGFVXdHB4jK1NUwVxwUMgF
+         hkQA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:list-unsubscribe:reply-to:subject:date:from
+         :feedback-id:list-unsubscribe-post:origin-messageid:message-id:to
+         :dkim-signature;
+        bh=CfefVnKHMRPfF+GcTRneGFNKctxK72miy3KO0bL9vdI=;
+        fh=oDh8x6c14Zfa9jLhHXoDJVc0JIAwRRTyl0vvlHtOSbw=;
+        b=WUS5KDk00ge17sGJPw0wB7nTOls6Dyj0LQyMd/qUuXW8G3RQ58qBXRzsXKGLlQpfFm
+         VTSxWgXBZXFtSdcOLZ7QTXUmm+w4stge8A11FyJtS4tqpx5UeM35sOrcC2rF0+NU7g4m
+         ZfHLtxT9cDlMpHSKxlnKIxlwvN+boe6N+UNHXfu3JL7UgTo5G/yNC1Mh96RUwnW7tYyg
+         uIZQwl+h7a0uXp9XxKH9hMppvAVHpG+ahhW4Zr2rVV8Lr8wsuH8KiPqziqDpmDS7MDxs
+         hkQxN80JuO6m1EkzIzUDSKkGzuailZv2kwD6DPWnR/lwda/ytO1Vk93x5T8khe9B9B1p
+         ZV3w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@mermaidchart.com header.s=brevo1 header.b=QHsYBkKA;
+       spf=pass (google.com: domain of bounces-303154042-1564879514@ps.d.sender-sib.com designates 77.32.148.253 as permitted sender) smtp.mailfrom=bounces-303154042-1564879514@ps.d.sender-sib.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=mermaidchart.com
+Return-Path: <bounces-303154042-1564879514@ps.d.sender-sib.com>
+Received: from ps.d.sender-sib.com (ps.d.sender-sib.com. [77.32.148.253])
+        by mx.google.com with ESMTPS id 2adb3069b0e04-58b011a1a64si3942181e87.426.2025.10.07.07.34.51
+        for <satyamgawali100@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Tue, 07 Oct 2025 07:34:51 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounces-303154042-1564879514@ps.d.sender-sib.com designates 77.32.148.253 as permitted sender) client-ip=77.32.148.253;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mermaidchart.com header.s=brevo1 header.b=QHsYBkKA;
+       spf=pass (google.com: domain of bounces-303154042-1564879514@ps.d.sender-sib.com designates 77.32.148.253 as permitted sender) smtp.mailfrom=bounces-303154042-1564879514@ps.d.sender-sib.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=mermaidchart.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=mermaidchart.com; q=dns/txt; s=brevo1; bh=CfefVnKHMRPfF+GcTRneGFNKctxK72miy3KO0bL9vdI=; h=from:reply-to:subject:date:to:mime-version:content-type:list-unsubscribe:x-csa-complaints:list-unsubscribe-post:message-id:x-sib-id:feedback-id;
+        b=QHsYBkKA29vR2ryF+7oVXnaCQ1nuqWNHcaLvG2V3tOn8jVCtmVezz2n0PFdJanmES7G5OSeCxqe4
+        ANMH8/4xKc/CF0GVYSLeRbxJiJSvIHECfbExDHpWRhQ84Do/VCMUyqxjm2SBFabCHBdjR80FrtjF
+        v5cJf+GJOx1aTY1+cG852/d9/msVTpHSbWbQkxG4CMTgHp5kBZQ4Ny9dxJbEOMqBTwuv0UZQRlhy
+        o1SByY0ZhtRPcsnCQybRJDbPfKIsVQ5pExFkI1x+D8VNoJAOBdRKU2BMl254KBTS9hpb3Gu5vti+
+        CQyvCfCE09Fv74jn0wxa40W+mCRDnvnFVxA0sA==
+X-CSA-Complaints: csa-complaints@eco.de
+X-Mailin-EID: MzAzMTU0MDQyfnNhdHlhbWdhd2FsaTEwMEBnbWFpbC5jb21%2BPDIwMjUxMDA3MTQzNC4xMDY3NTcxNjE2OEBzbXRwLXJlbGF5Lm1haWxpbi5mcj5%2BcHMuZC5zZW5kZXItc2liLmNvbQ%3D%3D
+To: <satyamgawali100@gmail.com>
+Message-Id: <202510071434.10675716168@smtp-relay.mailin.fr>
+Origin-messageId: <202510071434.10675716168@smtp-relay.mailin.fr>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: 77.32.148.253:8563844_-1:8563844:Sendinblue
+From: Mermaid <hello@mermaidchart.com>
+Date: Tue, 07 Oct 2025 14:34:50 +0000
+Subject: 🧜‍♀️ Welcome to Mermaid Chart
+X-sib-id: vM1I6WlOIsAj7Tn4zwm9wRagUrg0DomMOGEzcDoQV8Lmya0kZgqUKupLV_EfQ82qKwCIujQGzxIlelayHy0o9L_sgUpPr-hOQI4CGfY9OZ1-v3ANC-PTURAXz0iWnoYXEbTe08vB6RtefihAD7iyy0HvaQF4ex534iAZUNd5M8EY0oreRiZU
+Reply-To: <no-reply@mermaidchart.com>
+List-Unsubscribe: <https://ifgdiee.r.af.d.sendibt2.com/tr/un/li/dFSx9PbXZD9ZvD4Lvo2_r_3TAz7m99yXrwptr9O-qY6TTgUtz-k3QTxedvE1IPbam7YtYsfC0SDuq9K5suB0n9tZw4J9sD4Aqqqbf-jMNoPocTDyt-93-h32PvqUMToe5UT_d_xMvx6cIlb3DTNLrR9VluvmwkRXRKAJbtOGSXEQoLsfcrC1LDhYTbizAw9cPUC662fXm_kEdcfDtgE1pBP-bOeMiPPjLl8NGBC3qotV7Q4IgW713ihc>
+Content-Type: multipart/alternative; boundary="--_SiB-47ecf3498ccfd3ef-Part_1"
+Mime-Version: 1.0
+
+----_SiB-47ecf3498ccfd3ef-Part_1
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=utf-8
+
+Welcome to Mermaid Chart
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+
+
+**We=E2=80=99re excited for you to begin exploring our platform.**
+
+=C2=A0
+
+Learn how to use Mermaid Chart in our=C2=A0[5 minute Quickstart Guide!](htt=
+ps://www.youtube.com/watch?v=3DvYiLYpW0SGU)
+
+
+**Dive into your first flowchart!**
+
+=C2=A0
+
+Make your first flowchart to get used to Mermaid Chart's approach to diagra=
+ms.
+
+
+Some extra help never hurts,
+
+save these links for later.
+
+[**Mermaid Discord**](https://discord.gg/6HBuwRHW)
+
+=C2=A0
+
+[**Documentation & Help**](https://mermaid.js.org/intro/getting-started.htm=
+l)
+
+
+Ready to put your new knowledge into practice?
+
+
+[ Get Started](https://www.mermaidchart.com/app/projects?utm_source=3Dmailc=
+himp&utm_medium=3Dwelcome_journey&utm_campaign=3Dwelcome_email&utm_content=
+=3Dget_started)
+
+
+We read every message! Reply directly to this email or reach out to us at
+
+[hello@mermaidchart.com](mailto:customer-support@mermaidchart.com)
+
+####Mermaid Chart
+
+
+548 Market St PMB 75432, 94104, San Francisco
+
+[Unsubscribe](https://ifgdiee.r.af.d.sendibt2.com/tr/un/dRBorKaQGbttpcSo9TG=
+ZoPCDuUPd8AKJJlKWnXd9eNPG0V2H9KG_03GFdYWcfJvEX_d4BwP3OgWgX0CPGZyqOog2jTs8H5=
+gGtHEhKm7EBdVlu7nwWFwOv_DqFPwC9INZD5Y1VoH06jm7P0noWhE9Mtp_Cw2oxTGU2jOVxW8-T=
+yY269fv8s04F7y81zwOy46Su5CI-0h3fz3lXQjKGkDhfp_ny5Vc1IehhLIzK8Ir0TTnxO-DlJIR=
+TfkmA_zvqVAdLx6C67oRx65CDycPpgugCKEWFoL-BYVf)
+
+
+----_SiB-47ecf3498ccfd3ef-Part_1
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=utf-8
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org=
+/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns=3D"http://www.w3.org/1999/xht=
+ml" xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micros=
+oft-com:office:office"><head><meta http-equiv=3D"Content-Type" content=3D"t=
+ext/html; charset=3Dutf-8"/><meta http-equiv=3D"X-UA-Compatible" content=3D=
+"IE=3Dedge"/><meta name=3D"format-detection" content=3D"telephone=3Dno"/><m=
+eta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.0"=
+/><title>=F0=9F=A7=9C=E2=80=8D=E2=99=80=EF=B8=8F Welcome to Mermaid Chart</=
+title><style type=3D"text/css" emogrify=3D"no">#outlook a { padding:0; } .E=
+xternalClass { width:100%; } .ExternalClass, .ExternalClass p, .ExternalCla=
+ss span, .ExternalClass font, .ExternalClass td, .ExternalClass div { line-=
+height: 100%; } table td { border-collapse: collapse; mso-line-height-rule:=
+ exactly; } .editable.image { font-size: 0 !important; line-height: 0 !impo=
+rtant; } .nl2go_preheader { display: none !important; mso-hide:all !importa=
+nt; mso-line-height-rule: exactly; visibility: hidden !important; line-heig=
+ht: 0px !important; font-size: 0px !important; } body { width:100% !importa=
+nt; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; margin:0; pad=
+ding:0; } img { outline:none; text-decoration:none; -ms-interpolation-mode:=
+ bicubic; } a img { border:none; } table { border-collapse:collapse; mso-ta=
+ble-lspace:0pt; mso-table-rspace:0pt; } th { font-weight: normal; text-alig=
+n: left; } *[class=3D"gmail-fix"] { display: none !important; } </style><st=
+yle type=3D"text/css" emogrify=3D"no"> @media (max-width: 600px) { .gmx-kil=
+lpill { content: ' \03D1';} } </style><style type=3D"text/css" emogrify=3D"=
+no">@media (max-width: 600px) { .gmx-killpill { content: ' \03D1';} .r0-o {=
+ border-style: solid !important; margin: 0 auto 0 auto !important; width: 3=
+20px !important } .r1-i { background-color: #ffffff !important } .r2-c { bo=
+x-sizing: border-box !important; text-align: center !important; valign: top=
+ !important; width: 100% !important } .r3-o { border-style: solid !importan=
+t; margin: 0 auto 0 auto !important; width: 100% !important } .r4-i { paddi=
+ng-bottom: 10px !important; padding-top: 10px !important } .r5-c { box-sizi=
+ng: border-box !important; display: block !important; valign: top !importan=
+t; width: 100% !important } .r6-o { border-style: solid !important; width: =
+100% !important } .r7-o { border-style: solid !important; margin: 0 auto 0 =
+auto !important; width: 80px !important } .r8-i { padding-bottom: 20px !imp=
+ortant; padding-left: 15px !important; padding-right: 15px !important; padd=
+ing-top: 20px !important } .r9-i { padding-left: 0px !important; padding-ri=
+ght: 0px !important } .r10-c { box-sizing: border-box !important; padding-t=
+op: 15px !important; text-align: left !important; valign: top !important; w=
+idth: 100% !important } .r11-i { background-color: #f1f8fa !important; padd=
+ing-bottom: 20px !important; padding-left: 15px !important; padding-right: =
+15px !important; padding-top: 20px !important } .r12-c { box-sizing: border=
+-box !important; padding-bottom: 15px !important; padding-top: 15px !import=
+ant; text-align: left !important; valign: top !important; width: 100% !impo=
+rtant } .r13-c { box-sizing: border-box !important; padding-bottom: 15px !i=
+mportant; padding-top: 15px !important; text-align: center !important; vali=
+gn: top !important; width: 100% !important } .r14-i { padding-bottom: 0px !=
+important; padding-left: 15px !important; padding-right: 15px !important; p=
+adding-top: 0px !important } .r15-o { border-style: solid !important; margi=
+n: 0 auto 0 auto !important; margin-bottom: 15px !important; margin-top: 15=
+px !important; width: 100% !important } .r16-i { text-align: center !import=
+ant } .r17-r { background-color: #e0095f !important; border-radius: 10px !i=
+mportant; border-width: 0px !important; box-sizing: border-box; height: ini=
+tial !important; padding-bottom: 20px !important; padding-top: 20px !import=
+ant; text-align: center !important; width: 100% !important } .r18-c { box-s=
+izing: border-box !important; text-align: center !important; width: 100% !i=
+mportant } .r19-i { font-size: 0px !important; padding-bottom: 0px !importa=
+nt; padding-left: 105px !important; padding-right: 105px !important; paddin=
+g-top: 0px !important } .r20-c { box-sizing: border-box !important; width: =
+32px !important } .r21-o { border-style: solid !important; margin-right: 8p=
+x !important; width: 32px !important } .r22-i { padding-bottom: 5px !import=
+ant; padding-top: 5px !important } .r23-o { border-style: solid !important;=
+ margin-right: 0px !important; width: 32px !important } .r24-i { padding-bo=
+ttom: 15px !important; padding-top: 15px !important } .r25-c { box-sizing: =
+border-box !important; text-align: center !important; valign: top !importan=
+t; width: 320px !important } .r26-i { color: #3b3f44 !important; padding-bo=
+ttom: 20px !important; padding-left: 15px !important; padding-right: 15px !=
+important; padding-top: 20px !important } .r27-i { color: #3b3f44 !importan=
+t; padding-left: 0px !important; padding-right: 0px !important } .r28-c { b=
+ox-sizing: border-box !important; text-align: left !important; valign: top =
+!important; width: 100% !important } .r29-o { border-style: solid !importan=
+t; margin: 0 auto 0 0 !important; width: 100% !important } .r30-i { color: =
+#3b3f44 !important; padding-bottom: 15px !important; padding-top: 15px !imp=
+ortant; text-align: center !important } .r31-c { box-sizing: border-box !im=
+portant; text-align: center !important; valign: middle !important; width: 1=
+00% !important } .r32-o { background-size: cover !important; border-style: =
+solid !important; margin: 0 auto 0 auto !important; width: 100% !important =
+} .r33-i { color: #3b3f44 !important; padding-bottom: 10px !important; padd=
+ing-left: 0px !important; padding-right: 0px !important; padding-top: 10px =
+!important } .r34-i { color: #3b3f44 !important; text-align: center !import=
+ant } body { -webkit-text-size-adjust: none } .nl2go-responsive-hide { disp=
+lay: none } .nl2go-body-table { min-width: unset !important } .mobshow { he=
+ight: auto !important; overflow: visible !important; max-height: unset !imp=
+ortant; visibility: visible !important } .resp-table { display: inline-tabl=
+e !important } .magic-resp { display: table-cell !important } } </style><!-=
+-[if !mso]><!--><style type=3D"text/css" emogrify=3D"no">@import url("https=
+://fonts.googleapis.com/css2?family=3DRecursive"); </style><!--<![endif]-->=
+<style type=3D"text/css">p, h1, h2, h3, h4, ol, ul, li { margin: 0; } .nl2g=
+o-default-textstyle { color: #3b3f44; font-family: arial,helvetica,sans-ser=
+if; font-size: 16px; line-height: 1.5; word-break: break-word } .default-bu=
+tton { color: #ffffff; font-family: arial,helvetica,sans-serif; font-size: =
+16px; font-style: normal; font-weight: normal; line-height: 1.15; text-deco=
+ration: none; word-break: break-word } a, a:link { color: #0092ff; text-dec=
+oration: underline } .default-heading1 { color: #1F2D3D; font-family: arial=
+,helvetica,sans-serif; font-size: 36px; word-break: break-word } .default-h=
+eading2 { color: #1F2D3D; font-family: arial,helvetica,sans-serif; font-siz=
+e: 32px; word-break: break-word } .default-heading3 { color: #1F2D3D; font-=
+family: arial,helvetica,sans-serif; font-size: 24px; word-break: break-word=
+ } .default-heading4 { color: #1F2D3D; font-family: arial,helvetica,sans-se=
+rif; font-size: 18px; word-break: break-word } a[x-apple-data-detectors] { =
+color: inherit !important; text-decoration: inherit !important; font-size: =
+inherit !important; font-family: inherit !important; font-weight: inherit !=
+important; line-height: inherit !important; } .no-show-for-you { border: no=
+ne; display: none; float: none; font-size: 0; height: 0; line-height: 0; ma=
+x-height: 0; mso-hide: all; overflow: hidden; table-layout: fixed; visibili=
+ty: hidden; width: 0; } </style><!--[if mso]><xml> <o:OfficeDocumentSetting=
+s> <o:AllowPNG/> <o:PixelsPerInch>96</o:PixelsPerInch> </o:OfficeDocumentSe=
+ttings> </xml><![endif]--><style type=3D"text/css">a:link{color: #0092ff; t=
+ext-decoration: underline;}</style></head><body bgcolor=3D"#ffffff" text=3D=
+"#3b3f44" link=3D"#0092ff" yahoo=3D"fix" style=3D"background-color: #ffffff=
+;"><img width=3D"1" height=3D"1" src=3D"https://ifgdiee.r.af.d.sendibt2.com=
+/tr/op/Bwkp2HSudMyf0LxonCmCSvXMy5HPglCX8xpVPqeG-3UfqJLjIPcgjDV5SOilInPJhCSF=
+wtv7pYWWvCdMK-YhHweoXtm1Tf-3oi4tbn4NSQ-AZiqV5xvItTmzqP9NBKc_cbQKLOigHvP4A1G=
+BAYy5HlSE80ZMGU62ueQGTbftFONXYbzzSOea8WhIM5IBWlUeMO6IAdzY5b_tRlKqLcFizKD-kE=
+UI-DCtgYyJnGvTJw" style=3D"mso-hide:all"/><table cellpadding=3D"0" border=
+=3D"0" cellspacing=3D"0" style=3D"mso-hide: all; display: none;"> <tbody><t=
+r><td>Thank you for joining Mermaid Chart!
+
+=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=
+=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =
+=C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0=
+ =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=
+=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=
+=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C=
+ =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=
+=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =
+=C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=
+=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=
+=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =
+=C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0=
+ =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=
+=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=
+=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C=
+ =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=
+=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =
+=C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=
+=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=
+=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =
+=C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0=
+ =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=
+=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=
+=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C=
+ =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=
+=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =
+=C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=
+=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=
+=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =
+=C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0=
+ =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=
+=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=
+=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C=
+ =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=
+=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =
+=C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=
+=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=
+=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =
+=C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0=
+ =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=
+=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=
+=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C=
+ =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=
+=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =
+=C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=
+=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=
+=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =
+=C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0=
+ =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=
+=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=
+=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C=
+ =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=
+=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =
+=C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=
+=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=
+=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =
+=C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0=
+ =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=
+=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=
+=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C=
+ =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=
+=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =C2=AD=E2=80=8C =C2=A0 =
+=C2=AD</td></tr>
+                                      </tbody></table> <table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" class=3D"nl2go-=
+body-table" width=3D"100%" style=3D"background-color: #ffffff; width: 100%;=
+"><tbody><tr><td> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" r=
+ole=3D"presentation" width=3D"600" align=3D"center" class=3D"r0-o" style=3D=
+"table-layout: fixed; width: 600px;"><tbody><tr><td valign=3D"top" class=3D=
+"r1-i" style=3D"background-color: #ffffff;"> <table cellspacing=3D"0" cellp=
+adding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" align=3D"cen=
+ter" class=3D"r3-o" style=3D"table-layout: fixed; width: 100%;"><tbody><tr>=
+<td class=3D"r4-i" style=3D"padding-bottom: 10px; padding-top: 10px;"> <tab=
+le width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation"><tbody><tr><th width=3D"100%" valign=3D"top" class=3D"r5-c" s=
+tyle=3D"font-weight: normal;"> <table cellspacing=3D"0" cellpadding=3D"0" b=
+order=3D"0" role=3D"presentation" width=3D"80" align=3D"center" class=3D"r7=
+-o" style=3D"table-layout: fixed; width: 80px;"><tbody><tr><td style=3D"fon=
+t-size: 0px; line-height: 0px;"> <a href=3D"https://ifgdiee.r.af.d.sendibt2=
+.com/tr/cl/hBRhPVAAzH2VwxtbhTjkYVCy97Lic1KevFNel9QxPbfF4Jf4A8uB6UXxzPAGE3WF=
+qzWh2l96Csw0OAUIKz1qIxhVM1BFft-7q4qawdMVU46LewtWFCpOc4VNCkbmNWvDoL1rpn_2u2f=
+gKuAIlx0QiY8EUUgZurk3HXOF3YIszTJNwGkZxYESUgmGdoPZB8dFvfCAF552cJc5zhg-Fa4ZPg=
+vEPmVpydE7lsGnGAes9-gItRkd9LBj0LD3p41CPVBduSWspOQRRFQtH5NvlHdkmA7QLk_GPavbG=
+gPlVg" target=3D"_blank" style=3D"color: #0092ff; text-decoration: underlin=
+e;"> <img src=3D"https://ifgdiee.r.af.d.sendibt2.com/im/8563844/47a8f438431=
+808223791933aa26d218da43b5125edc9bcf0878943078749326d.png?e=3Dy4A8sMSzbrDNQ=
+jZwwtW87byOiIGUQCgEfluCvdZc2CykhBF7ztnJ-Ovj46UNPmwsmi2a1Ro1eutjfkk8OKVxGDrY=
+a8VLHKTQXU8MSPiFMDRhR3G_H3li8_wzqJg55-YoOs_ArFzgi4C8rqqq8MuKGHdrQev-2YCHqlG=
+IZ8cRAQniUSc7JvNRc3W3kCJbsDXESOfVNUnSWumYDwTA86EZUg--5qZGW5lduTjgFO6li0N7ps=
+lnQPmaxqDjVjJC_9WKwmomxSTjzDXLObrFzJvdnI_5b_rHVF48obUyFzN9qgWG6-6VVC-P2iNHC=
+KMqhEI1SAYilPiy70PFMxM" width=3D"80" border=3D"0" style=3D"display: block; =
+width: 100%;"/></a> </td> </tr></tbody></table></th> </tr></tbody></table><=
+/td> </tr></tbody></table><table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation" width=3D"100%" align=3D"center" class=3D"r3-o"=
+ style=3D"table-layout: fixed; width: 100%;"><tbody><tr><td class=3D"r8-i" =
+style=3D"padding-bottom: 20px; padding-top: 20px;"> <table width=3D"100%" c=
+ellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbod=
+y><tr><th width=3D"100%" valign=3D"top" class=3D"r5-c" style=3D"font-weight=
+: normal;"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D=
+"presentation" width=3D"100%" class=3D"r6-o" style=3D"table-layout: fixed; =
+width: 100%;"><tbody><tr><td valign=3D"top" class=3D"r9-i" style=3D"padding=
+-left: 15px; padding-right: 15px;"> <table width=3D"100%" cellspacing=3D"0"=
+ cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=
+=3D"r10-c nl2go-default-textstyle" align=3D"left" style=3D"color: #3b3f44; =
+font-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5;=
+ word-break: break-word; padding-top: 15px; text-align: left; valign: top;"=
+> <div><h1 class=3D"default-heading1" style=3D"margin: 0; color: #1f2d3d; f=
+ont-family: arial,helvetica,sans-serif; font-size: 36px; word-break: break-=
+word; text-align: center;"><span style=3D"color: #e0095f; font-family: aria=
+l; font-size: 28px;">Welcome to Mermaid Chart</span></h1></div> </td> </tr>=
+</tbody></table></td> </tr></tbody></table></th> </tr></tbody></table></td>=
+ </tr></tbody></table><table cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" role=3D"presentation" width=3D"100%" align=3D"center" class=3D"r3-o" sty=
+le=3D"table-layout: fixed; width: 100%;"><tbody><tr><td class=3D"r11-i" sty=
+le=3D"background-color: #f1f8fa; padding-bottom: 20px; padding-top: 20px;">=
+ <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" rol=
+e=3D"presentation"><tbody><tr><th width=3D"50%" valign=3D"top" class=3D"r5-=
+c" style=3D"font-weight: normal;"> <table cellspacing=3D"0" cellpadding=3D"=
+0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r6-o" style=
+=3D"table-layout: fixed; width: 100%;"><tbody><tr><td valign=3D"top" class=
+=3D"r9-i" style=3D"padding-left: 15px; padding-right: 15px;"> <table width=
+=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presenta=
+tion"><tbody><tr><td class=3D"r12-c nl2go-default-textstyle" align=3D"left"=
+ style=3D"color: #3b3f44; font-family: arial,helvetica,sans-serif; font-siz=
+e: 16px; line-height: 1.5; word-break: break-word; padding-bottom: 15px; pa=
+dding-top: 15px; text-align: left; valign: top;"> <div><p style=3D"margin: =
+0; text-align: center;"><span style=3D"color: #418799; font-family: arial; =
+font-size: 17px;"><strong>We=E2=80=99re excited for you to begin exploring =
+our platform.</strong></span></p><p style=3D"margin: 0; text-align: center;=
+">=C2=A0</p><p style=3D"margin: 0; text-align: center;"><span style=3D"colo=
+r: #1e1a2e; font-family: arial;">Learn how to use Mermaid Chart in our</spa=
+n><span style=3D"font-family: arial;">=C2=A0</span><a href=3D"https://ifgdi=
+ee.r.af.d.sendibt2.com/tr/cl/O675G8Gsfgd1C25jDSs5v79C3gO6j64oQjG1NhgXZFkQmt=
+T_mT8ThIFYhqCyjLXT21XDsAi-Aq6f0ew_9-E8YqEoUcdDcxvfA-2xi7hWVnzBsuF_FnHvDeJeF=
+K4SqRt28y_MLi0X4ZEkROB7DPPGy26aDfNV8sVs0liZga-2vNyjUIZSrp6OKu5Vvu-9KIg5Swfn=
+Be5lpFJhltiSVulT3kDQ827B85cBcU6R-of3h4AR4WZ18bzlRWliwZErcQexaBDk6QtaTGixODA=
+XYM45POpWgxiP97yK5U0tcLvJ1holgjhDTrOZmbIXil1Kjw" target=3D"_blank" style=3D=
+"color: #0092ff; text-decoration: underline;"><span style=3D"color: #ff5449=
+; font-family: arial;">5 minute Quickstart Guide!</span></a></p></div> </td=
+> </tr></tbody></table></td> </tr></tbody></table></th> <th width=3D"50%" v=
+align=3D"top" class=3D"r5-c" style=3D"font-weight: normal;"> <table cellspa=
+cing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"10=
+0%" class=3D"r6-o" style=3D"table-layout: fixed; width: 100%;"><tbody><tr><=
+td valign=3D"top" class=3D"r9-i" style=3D"padding-left: 15px; padding-right=
+: 15px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r13-c" align=3D"center=
+" style=3D"font-size: 0px; line-height: 0px; padding-bottom: 15px; padding-=
+top: 15px; valign: top;"> <a href=3D"https://ifgdiee.r.af.d.sendibt2.com/tr=
+/cl/hcgFBh_7bfWVsT3kD6VvemQTadAOov9CkXRhrhIGhb3wADK6hHYw6KJDflmHaR53-2AzYaz=
+2ibKW1_idVwwyI3X-7LcPvHt0hoRcg4-87z-zKbOr8FbOTvWZEOCE9nkVlR8GrITj_3AGsRhy3l=
+-GPY2wDNXTcT6PY6UlCawSvVfcgyC7eLEzwlJZp6Ct58-lOO_evShph2Ph48HqrXxLOcXbC-2lt=
+0HgcazwhvfkDUCr4X4k7jEg6V1D3F2RVnSGpYceHiUHE4dIuRw1zu6nSbqTsy_I-BvumA0HGPxd=
+ddr9Su7PlHYi1rtkzQalNQ" target=3D"_blank" style=3D"color: #0092ff; text-dec=
+oration: underline;"> <img src=3D"https://ifgdiee.r.af.d.sendibt2.com/im/85=
+63844/367f85149acf22db18f83268bad8cbb2f1252ee0f7dbcc844fbc2b82110ef25b.png?=
+e=3DIDTjrBVRvRyL1JY9azsiVdXACtgdwTkSSLyHTNWgDgzCCuuK70wjyb3auWaQLN5Ukgdnj45=
+L0umQw5JtIimx7PrRoxhMBc3cVqTQZloIOsSUw_FVmhyJbFZ1i2Axy8ttCracJ6uO6JoHBetJnD=
+krkH7wpTzEfM51X41WJdhS7UwCsXDwIoH0V1Z9nuppXJ7B3sSlu1aFPWiX43jGUagj4v-TQVv_g=
+kJPzitUo03TfOSV1Q3ExX70cjXRe6dCsYgJ9A-bEbF_0Mr6Hq5eBhWBam53MMly71knLqcZLwXD=
+AXXgXHRCOZ0eravyYPxlNIiivtfiRZXBDha6NWM" width=3D"270" border=3D"0" style=
+=3D"display: block; width: 100%;"/></a> </td> </tr></tbody></table></td> </=
+tr></tbody></table></th> </tr></tbody></table></td> </tr></tbody></table><t=
+able cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"=
+ width=3D"100%" align=3D"center" class=3D"r3-o" style=3D"table-layout: fixe=
+d; width: 100%;"><tbody><tr><td class=3D"r11-i" style=3D"background-color: =
+#f1f8fa; padding-bottom: 20px; padding-top: 20px;"> <table width=3D"100%" c=
+ellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbod=
+y><tr><th width=3D"50%" valign=3D"top" class=3D"r5-c" style=3D"font-weight:=
+ normal;"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation" width=3D"100%" class=3D"r6-o" style=3D"table-layout: fixed; w=
+idth: 100%;"><tbody><tr><td valign=3D"top" class=3D"r9-i" style=3D"padding-=
+left: 15px; padding-right: 15px;"> <table width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=
+=3D"r12-c nl2go-default-textstyle" align=3D"left" style=3D"color: #3b3f44; =
+font-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5;=
+ word-break: break-word; padding-bottom: 15px; padding-top: 15px; text-alig=
+n: left; valign: top;"> <div><p style=3D"margin: 0; text-align: center;"><s=
+pan style=3D"color: #418799; font-family: arial; font-size: 17px;"><strong>=
+Dive into your first flowchart!</strong></span></p><p style=3D"margin: 0; t=
+ext-align: center;">=C2=A0</p><p style=3D"margin: 0; text-align: center;"><=
+span style=3D"color: #1e1a2e; font-family: arial;">Make your first flowchar=
+t to get used to Mermaid Chart&#39;s approach to diagrams.</span></p></div>=
+ </td> </tr></tbody></table></td> </tr></tbody></table></th> <th width=3D"5=
+0%" valign=3D"top" class=3D"r5-c" style=3D"font-weight: normal;"> <table ce=
+llspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=
+=3D"100%" class=3D"r6-o" style=3D"table-layout: fixed; width: 100%;"><tbody=
+><tr><td valign=3D"top" class=3D"r9-i" style=3D"padding-left: 15px; padding=
+-right: 15px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" b=
+order=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r13-c" align=3D"c=
+enter" style=3D"font-size: 0px; line-height: 0px; padding-bottom: 15px; pad=
+ding-top: 15px; valign: top;"> <a href=3D"https://ifgdiee.r.af.d.sendibt2.c=
+om/tr/cl/IHfvdzU6EZVNK2XTFcG2pdygT4yCJSk5J2ar5O0YLyTiRO6DDB1lCXkXeewEoAe5kB=
+HA5KRX7HTZXspktsjtHIuhoyQcEYWqyShkiSgMITq5xugodifUe9HQ8I-nVo48fk_hN013ZMHRv=
+iAL8U0pIo5KgZU6qXp68FMz-rvagCyf1SkfQZrKsJhut8aC2jSJT-02dHiWO54m0ZasbDqQ28Gs=
+3JdaQ4yNVS_MPkcQqQ-BsOfp6pZv87Dgd-XQWlK3FR8qm-LQPVJptYLKrheNVHg8UUfXo8-AiBG=
+P6iUThCatA8bIVeaG89a-dSEhhA" target=3D"_blank" style=3D"color: #0092ff; tex=
+t-decoration: underline;"> <img src=3D"https://ifgdiee.r.af.d.sendibt2.com/=
+im/8563844/61452fa41e1024229a678494e09a2a31152ae924db17eb5645fddcda22a54d55=
+.png?e=3DxlTcz04I7pdqXph6f0kcDzuZYt7rXW24cUAIyTf47ggXy2S3IVZP11cAeC3ExWwQQr=
+yLbzrAtAv9pV5Aso11ZDSs687spt4WpjQbxH2ZF7SoBiXrDYE71fb7MHAXv4RtUGyMhTFXBu1SZ=
+JqRtNvgRY9HV_EJT3--8K0-SflkgG6VDt9K-NUuyb-vSDdkMCVFNASsW-oQba-JekV04w8NCvgH=
+HcT7mPTSk7C7TOyt-8X7pcSDQlrhZxxuB3hs9JTlB_v0IcDJjHH1sDbA_3Z8bvXmpkdY1mruBPc=
+6E3jXLMz4Y4cEMpvaBMAnVxmXos8iV-f22osyCyBzE0M" width=3D"270" border=3D"0" st=
+yle=3D"display: block; width: 100%;"/></a> </td> </tr></tbody></table></td>=
+ </tr></tbody></table></th> </tr></tbody></table></td> </tr></tbody></table=
+><table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentati=
+on" width=3D"100%" align=3D"center" class=3D"r3-o" style=3D"table-layout: f=
+ixed; width: 100%;"><tbody><tr><td class=3D"r11-i" style=3D"background-colo=
+r: #f1f8fa; padding-bottom: 20px; padding-top: 20px;"> <table width=3D"100%=
+" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><t=
+body><tr><th width=3D"50%" valign=3D"top" class=3D"r5-c" style=3D"font-weig=
+ht: normal;"> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation" width=3D"100%" class=3D"r6-o" style=3D"table-layout: fixe=
+d; width: 100%;"><tbody><tr><td valign=3D"top" class=3D"r9-i" style=3D"padd=
+ing-left: 15px; padding-right: 15px;"> <table width=3D"100%" cellspacing=3D=
+"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td cla=
+ss=3D"r12-c nl2go-default-textstyle" align=3D"left" style=3D"color: #3b3f44=
+; font-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.=
+5; word-break: break-word; padding-bottom: 15px; padding-top: 15px; text-al=
+ign: left; valign: top;"> <div><p style=3D"margin: 0; text-align: center;">=
+<span style=3D"color: #1e1a2e; font-family: arial;">Some extra help never h=
+urts,</span></p><p style=3D"margin: 0; text-align: center;"><span style=3D"=
+color: #1e1a2e; font-family: arial;">save these links for later.</span></p>=
+</div> </td> </tr></tbody></table></td> </tr></tbody></table></th> <th widt=
+h=3D"50%" valign=3D"top" class=3D"r5-c" style=3D"font-weight: normal;"> <ta=
+ble cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" =
+width=3D"100%" class=3D"r6-o" style=3D"table-layout: fixed; width: 100%;"><=
+tbody><tr><td valign=3D"top" class=3D"r9-i" style=3D"padding-left: 15px; pa=
+dding-right: 15px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D=
+"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=3D"r12-c nl2go-=
+default-textstyle" align=3D"left" style=3D"color: #3b3f44; font-family: ari=
+al,helvetica,sans-serif; font-size: 16px; line-height: 1.5; word-break: bre=
+ak-word; padding-bottom: 15px; padding-top: 15px; text-align: left; valign:=
+ top;"> <div><p style=3D"margin: 0; text-align: center;"><a href=3D"https:/=
+/ifgdiee.r.af.d.sendibt2.com/tr/cl/MDI56IU_de0tbl3RMgrpTaSfBsxP-yCFTDixmQpV=
+4NsoKkiR4mRybDLrsgc9UgWI31jfIGKFwOoisNvZ-DRzYX31eiOkpPczmK_gRkBnrmec57eFjpz=
+8rNLweZUWu8MWidxoqcE_L5wqCIo1oBZGJvBVJBQekmtabbsrUd9ap6FzufPIf6xvWq5Ae9rVCb=
+L3EyvZeDEJexSTwAss6XNPGaTQKfJJ3CkZ70xdWHWXkoPiqqBy_mmEXClw1BrtZubwFKeU_o28F=
+zEz2pkUY7tGLd4LqEPpfC56YAo" target=3D"_blank" style=3D"color: #0092ff; text=
+-decoration: underline;"><span style=3D"color: #ff5449; font-family: arial;=
+"><strong>Mermaid Discord</strong></span></a></p><p style=3D"margin: 0;">=
+=C2=A0</p><p style=3D"margin: 0; text-align: center;"><a href=3D"https://if=
+gdiee.r.af.d.sendibt2.com/tr/cl/B4KtEle9_ZtonTisnIb-BmX6fHUDOz7p3BukZjvoK42=
+FZIE1a4D5A0za1n6Dnwrl3o3YCxCt6mywSd0QW0aoBA7Zr8rzOKQZP0lIEf14NtAEdYMPqkYvWB=
+KQv9P19dACHxku6njy-q-TzLDYhwYP8c-zLRMuGRaNDC991BBHvBq9zBuEUABkIWdtj9Qw9m3Tq=
+u6E--1-dTO9YpEDVfK0_NKetDBNR3oPJN65KKgqR9PiY2O-dNKSSaUgJKNLsAn8t_496j6spe9K=
+tBOdaJ9uzoW33ecwZJ6-aSWCCKoOK6r5Fxo9MkBlhKqKZeztoL3BRq0" style=3D"color: #0=
+092ff; text-decoration: underline;"><span style=3D"color: #ff5449; font-fam=
+ily: arial;"><strong>Documentation &amp; Help</strong></span></a></p></div>=
+ </td> </tr></tbody></table></td> </tr></tbody></table></th> </tr></tbody><=
+/table></td> </tr></tbody></table><table cellspacing=3D"0" cellpadding=3D"0=
+" border=3D"0" role=3D"presentation" width=3D"100%" align=3D"center" class=
+=3D"r3-o" style=3D"table-layout: fixed; width: 100%;"><tbody><tr><td class=
+=3D"r14-i"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" borde=
+r=3D"0" role=3D"presentation"><tbody><tr><th width=3D"100%" valign=3D"top" =
+class=3D"r5-c" style=3D"font-weight: normal;"> <table cellspacing=3D"0" cel=
+lpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r=
+6-o" style=3D"table-layout: fixed; width: 100%;"><tbody><tr><td valign=3D"t=
+op" class=3D"r9-i" style=3D"padding-left: 15px; padding-right: 15px;"> <tab=
+le width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"=
+presentation"><tbody><tr><td class=3D"r12-c nl2go-default-textstyle" align=
+=3D"left" style=3D"color: #3b3f44; font-family: arial,helvetica,sans-serif;=
+ font-size: 16px; line-height: 1.5; word-break: break-word; padding-bottom:=
+ 15px; padding-top: 15px; text-align: left; valign: top;"> <div><p style=3D=
+"margin: 0; text-align: center;"><span style=3D"font-family: arial; font-si=
+ze: 18px;">Ready to put your new knowledge into practice?</span></p></div> =
+</td> </tr><tr><td class=3D"r2-c" align=3D"center"> <table cellspacing=3D"0=
+" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"188" class=
+=3D"r15-o" style=3D"table-layout: fixed; width: 188px;"><tbody><tr class=3D=
+"nl2go-responsive-hide"><td height=3D"15" style=3D"font-size: 15px; line-he=
+ight: 15px;">=C2=AD</td> </tr><tr><td height=3D"18" align=3D"center" valign=
+=3D"top" class=3D"r16-i nl2go-default-textstyle" style=3D"color: #3b3f44; f=
+ont-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5; =
+word-break: break-word;">  <!--[if mso]> <v:roundrect xmlns:v=3D"urn:schema=
+s-microsoft-com:vml" xmlns:w=3D"urn:schemas-microsoft-com:office:word" href=
+=3D"https://ifgdiee.r.af.d.sendibt2.com/tr/cl/IIC_j22nUQF5r-XIDNGbwEd7Azzgn=
+cFNNfTFhbcA3YgQEkZlS_U1uj2tKJvyqZ-BZgtI3IjsWKLBmlWBOnhID3ldwXO5yXB2k7C5gsAk=
+0APQHnAtkBj6otPsX677OVrR1LoKMUgpapqvS9bvHS0j58pshJGlTp_O8w08r4vbpwpbc9O7Men=
+i2UgfhYEVo-N3RwMmU9Ru5oRNLpPjyX9iUQ3AWEjqcv1QNios8cf9aw-BWU99PN8UDeB65CuOgb=
+KaK9_FmZCQ5kx1z25JO51fg7fVswhC5WDrvJlEFStopyJDpXFnyC5yNfpzx_qrtSvrEgc7UA3sX=
+5DWBACW1R_FgzKCGwzCc8VizjWR6odOisn1Ef1d032KTinBav49d9LRFuY0gfSL0KBQ5wBNv_VO=
+wOzwfOOwOp79XsPJZJynsFk0AxAeoRduZdhP634-gGPFoymUKdS-AB0k5eQ2TQ" style=3D"v-=
+text-anchor:middle; height: 57px; width: 187px;" arcsize=3D"18%" fillcolor=
+=3D"#e0095f" strokecolor=3D"#e0095f" strokeweight=3D"1px" data-btn=3D"1"> <=
+w:anchorlock> </w:anchorlock> <v:textbox inset=3D"0,0,0,0"> <div style=3D"d=
+isplay:none;"> <center class=3D"default-button"><span><span style=3D"font-f=
+amily:arial;">Get Started</span></span></center> </div> </v:textbox> </v:ro=
+undrect> <![endif]-->  <!--[if !mso]><!-- --> <a href=3D"https://ifgdiee.r.=
+af.d.sendibt2.com/tr/cl/t02ASpoSxox3davLTljoFVBkCW6mpksWzPfs5qM-iCyR1jjaaxy=
+zvRBspk1Qy4qJTC26HI6IBWtzFclg_OEoTu31nqBM_DCPyu9BTWRIQY6VnavStPUK2DJDsoi1I6=
+Ts4NiOjq8-H1hVt_wl4Ly1_7v3tufJmFEnyYCHYfOZ1pdjltBrmzDhpSpkB8j5zx0Y8OrgSswuT=
+YOiDkEDesT3ftgg0lo5KDOP8ZfwJxx_qtyy2iob-M26B1va24IlBSifIRXA3JVCxqT5W_X6oJk4=
+eQtMJjF-bYciTFlYDeqPFmrETgcPLanNm4GySWZfmmj3QCxZL5jQxsusVmVyKKhvhwmQfuHG-Xw=
+E3CA4rDWzQnD4WSGBhCTMw6hGMJu6xAh4hwV9S4LTAyRFrVqfXi93K9T0BTVNAmPIrXUXegnRlG=
+JcIXxNv0B_gBYmMTaJTaSJ4T2uXrOOpiJvSfp5nw" class=3D"r17-r default-button" ta=
+rget=3D"_blank" data-btn=3D"1" style=3D"font-style: normal; font-weight: no=
+rmal; line-height: 1.15; text-decoration: none; word-break: break-word; bor=
+der-style: solid; word-wrap: break-word; display: block; -webkit-text-size-=
+adjust: none; background-color: #e0095f; border-color: #e0095f; border-radi=
+us: 10px; border-width: 0px; color: #ffffff; font-family: arial,helvetica,s=
+ans-serif; font-size: 16px; height: 18px; mso-hide: all; padding-bottom: 20=
+px; padding-top: 20px; width: 188px;"> <span><span style=3D"font-family: ar=
+ial;">Get Started</span></span></a> <!--<![endif]--> </td> </tr><tr class=
+=3D"nl2go-responsive-hide"><td height=3D"15" style=3D"font-size: 15px; line=
+-height: 15px;">=C2=AD</td> </tr></tbody></table></td> </tr><tr><td class=
+=3D"r12-c nl2go-default-textstyle" align=3D"left" style=3D"color: #3b3f44; =
+font-family: arial,helvetica,sans-serif; font-size: 16px; line-height: 1.5;=
+ word-break: break-word; padding-bottom: 15px; padding-top: 15px; text-alig=
+n: left; valign: top;"> <div><p style=3D"margin: 0; text-align: center;"><s=
+pan style=3D"font-family: arial; font-size: 15px;">We read every message! R=
+eply directly to this email or reach out to us at</span></p><p style=3D"mar=
+gin: 0; text-align: center;"><a href=3D"mailto:customer-support@mermaidchar=
+t.com" style=3D"color: #0092ff; text-decoration: underline;"><span style=3D=
+"color: #ff5449; font-family: arial;">hello@mermaidchart.com</span></a></p>=
+</div> </td> </tr><tr><td class=3D"r18-c" align=3D"center"> <table cellspac=
+ing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"570=
+" align=3D"center" class=3D"r3-o" style=3D"table-layout: fixed; width: 570p=
+x;"><tbody><tr><td valign=3D"top"> <table width=3D"100%" cellspacing=3D"0" =
+cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><td class=
+=3D"r18-c" align=3D"center" style=3D"display: inline-block;"> <table cellsp=
+acing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"5=
+70" align=3D"center" class=3D"r3-o" style=3D"table-layout: fixed; width: 57=
+0px;"><tbody><tr><td class=3D"r19-i" style=3D"padding-left: 212px; padding-=
+right: 212px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" b=
+order=3D"0" role=3D"presentation"><tbody><tr><th width=3D"98" class=3D"r20-=
+c mobshow resp-table" style=3D"font-weight: normal;"> <table cellspacing=3D=
+"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" cla=
+ss=3D"r21-o" style=3D"table-layout: fixed; width: 100%;"><tbody><tr><td cla=
+ss=3D"r22-i" style=3D"font-size: 0px; line-height: 0px; padding-bottom: 5px=
+; padding-top: 5px;"> <a href=3D"https://ifgdiee.r.af.d.sendibt2.com/tr/cl/=
+ApK7HVV5ikQTYjGxhM-CW3LCL5REfKv4MYalkBmnJ5ZRaQVzhNwz_0P_Ah0dZiTjuzxcB3-Ug0d=
+lr_IibaoMfKKATxoMZ4kjqMMZtS51dWTn02P2qGZcIR7JjjCnE3kOqKr5RR1TFP5cagIlgsGQ-5=
+m4tCHqpJny-n5OP1ntRa5jjH3Nm7oFz1hzXdiolM3f3Q8JPpJJ5kqY7Mynnch4pRqoBQweCcEDK=
+xqvYG46VBzN1oHM_OqfgWMU94jUhcVbijyzqEawgYCF2u-EnJ0VmHG0cIfDVGxbpA" target=
+=3D"_blank" style=3D"color: #0092ff; text-decoration: underline;"> <img src=
+=3D"https://ifgdiee.r.af.d.sendibt2.com/im/8563844/d28e337a8e05c1e8e0913559=
+753e26e1482d962fa321992e7dbd7df1da869d66.png?e=3DCrO8rKsTi9QgsllI9Z30NsNrAK=
+v5ALAZCL-jemaTiP5fi1R_9qyTkQyDKtnTrOfTM7SAw3777kGFL5tpNwNeH3ZrZvtxsFqBtPb46=
+SeenxexEFeTtMzSkh7S4NBwoUBRqvlZn7X4DzKZTZWHlymiPZviFj8oTImCGb5hjfpy_Q5syMSE=
+Zd5IciP-aSvL0vpxvnU8T30-h4GCpUB86PeXkTF8qMGkeBpodUPheqW3oWUnoc1IAvGF4HfYCup=
+0a_kofqUozWbpPN9uD5ncNr4SjwG9RnhoqDbxhaJAobkbnJSyzc7T-ZpCtO6z-1y4aNXlbL9h" =
+width=3D"48" border=3D"0" style=3D"display: block; width: 100%;"/></a> </td=
+> <td class=3D"nl2go-responsive-hide" width=3D"50" style=3D"font-size: 0px;=
+ line-height: 1px;">=C2=AD </td> </tr></tbody></table></th> <th width=3D"48=
+" class=3D"r20-c mobshow resp-table" style=3D"font-weight: normal;"> <table=
+ cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" wid=
+th=3D"100%" class=3D"r23-o" style=3D"table-layout: fixed; width: 100%;"><tb=
+ody><tr><td class=3D"r22-i" style=3D"font-size: 0px; line-height: 0px; padd=
+ing-bottom: 5px; padding-top: 5px;"> <a href=3D"https://ifgdiee.r.af.d.send=
+ibt2.com/tr/cl/dhTrccMDyvKjxoEFH5-kWd-aIetFayrif-N7M4ZEsFnBnbTsdALDeAUVYXpx=
+rt1LTEqmn4y4_NAUUUktYvO5jndt9B0yjtyouLytMnIAAwhtExfHyBepwJIea0Dol-wtr72I0jF=
+gAgwYNdFGuDruClJcoqC_a5WUtTTUkt-isCZMOG99Om60-QMKJhNTH1yHaEX52VErFiODg4pUWg=
+J80W71_GgOByUMUy6xxp3LWrjfJRa6t-gy2hhiinGSk4cRPdPcbYTxXZb5YU6_fmQvrWednfCLK=
+x1nrE4y3viUp8BZi66SeQbnTaab_JN2f4Q" target=3D"_blank" style=3D"color: #0092=
+ff; text-decoration: underline;"> <img src=3D"https://ifgdiee.r.af.d.sendib=
+t2.com/im/8563844/9b7ee98d10a735b118a524e610da4422283f5a57ee951b8f27b196e8e=
+ecd56b0.png?e=3Dg0gMRKKj6tjfVWu_Ynu86cMsy4QXfcc45LwlakFHisLT8KUKfsenPU1uODG=
+wLOrYqz7i5SDpP-vV6Bhl-i5VdlChS1RDDRaGwxpf0kxFN_elJoDlW1l4wlBvHRHR6dK6pJujUf=
+WOafQ6oo9Pv1bfYBAIPhX8lX0yc4JgBmjN7KrRArdEPLr36Elv5eLCct9lIWdp3THDARjj1uPST=
+1AbRoY3NZ8YZIcaGkT5rj9S1y7yRl3-4QfVsX9ld8vcfEoMqxpXcKUz6mamh491EAqm48ZRqI8Y=
+6T9tUXIo-O6Nwdw0HlhV4laWkNjjo3GOau2f-hrXbg" width=3D"48" border=3D"0" style=
+=3D"display: block; width: 100%;"/></a> </td> </tr></tbody></table></th> </=
+tr></tbody></table></td> </tr></tbody></table></td> </tr></tbody></table></=
+td> </tr></tbody></table></td> </tr><tr><td class=3D"r2-c" align=3D"center"=
+> <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentat=
+ion" width=3D"216" class=3D"r3-o" style=3D"table-layout: fixed; width: 216p=
+x;"><tbody><tr><td class=3D"r24-i" style=3D"font-size: 0px; line-height: 0p=
+x; padding-bottom: 15px; padding-top: 15px;"> <img src=3D"https://ifgdiee.r=
+.af.d.sendibt2.com/im/8563844/49e997e94551562b8d9f3d2c1b2e0472ca0ed918f55cf=
+a385e6a880473ac672c.png?e=3Dd3aahkY8NtBawrvuq4wtQgqsJX5mSDQHDpeA4zNLVJc04ci=
+UT8Q-qFYWbVJBd_twVKS4wf8qX8y8iS0SIqNzr_JlRQSzuUhLXP5HIJf7NPXJq9NNxAKsJfxLAk=
+LNzQ4mV3SU0pWajD_Wx0qUSC0l52HURDnEd7jgaTPvz5UkiahS1OJXbtSzMLEIAlXxsLlBvHAwz=
+rvlyVjpLxPmU9zHYYLeQCY750hiox2YUze7ztD7YzW2g5rfUXEl4bxoGd5esDt76eK6g_OpPlLE=
+0fCcDkaTP8LmZbe57XRcRndTfBtFk3ZAFlo2fVO4V_i03v945TKB-NJELW3JI3c" width=3D"2=
+16" border=3D"0" style=3D"display: block; width: 100%;"/></td> </tr></tbody=
+></table></td> </tr></tbody></table></td> </tr></tbody></table></th> </tr><=
+/tbody></table></td> </tr></tbody></table></td> </tr></tbody></table><table=
+ cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" wid=
+th=3D"100%" align=3D"center" class=3D"r3-o" style=3D"table-layout: fixed; w=
+idth: 100%;"><tbody><tr><td valign=3D"top"> <table cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" role=3D"presentation" width=3D"600" align=3D"cente=
+r" class=3D"r0-o" style=3D"table-layout: fixed; width: 600px;"><tbody><tr><=
+td class=3D"r26-i" style=3D"color: #3b3f44; font-size: 16px; padding-bottom=
+: 20px; padding-top: 20px;"> <table width=3D"100%" cellspacing=3D"0" cellpa=
+dding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr><th width=3D"100%=
+" valign=3D"top" class=3D"r5-c" style=3D"font-weight: normal;"> <table cell=
+spacing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D=
+"100%" class=3D"r6-o" style=3D"table-layout: fixed; width: 100%;"><tbody><t=
+r><td valign=3D"top" class=3D"r27-i" style=3D"color: #3b3f44; font-size: 16=
+px; padding-left: 15px; padding-right: 15px;"> <table width=3D"100%" cellsp=
+acing=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation"><tbody><tr=
+><td class=3D"r28-c" align=3D"left"> <table cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r29-o" st=
+yle=3D"table-layout: fixed; width: 100%;"><tbody><tr><td align=3D"center" v=
+align=3D"top" class=3D"r30-i nl2go-default-textstyle" style=3D"font-family:=
+ arial,helvetica,sans-serif; line-height: 1.5; word-break: break-word; colo=
+r: #3b3f44; font-size: 16px; padding-bottom: 15px; padding-top: 15px; text-=
+align: center;"> <div><h4 class=3D"default-heading4" style=3D"margin: 0; fo=
+nt-family: arial,helvetica,sans-serif; word-break: break-word; color: #1F2D=
+3D; font-size: 18px;"><span style=3D"font-size: 18px;">Mermaid Chart</span>=
+</h4><p style=3D"margin: 0;"><span style=3D"font-size: 16px;">548 Market St=
+ PMB 75432, 94104, San Francisco</span></p></div> </td> </tr></tbody></tabl=
+e></td> </tr><tr><td class=3D"r31-c" align=3D"center"> <table cellspacing=
+=3D"0" cellpadding=3D"0" border=3D"0" role=3D"presentation" width=3D"570" a=
+lign=3D"center" class=3D"r32-o" style=3D"table-layout: fixed; width: 570px;=
+"><tbody><tr><td class=3D"r33-i" style=3D"color: #3b3f44; font-size: 16px; =
+padding-bottom: 10px; padding-left: 232px; padding-right: 232px; padding-to=
+p: 10px;"> <table width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" role=3D"presentation"><tbody><tr><th width=3D"106" valign=3D"top" cl=
+ass=3D"r5-c" style=3D"font-weight: normal;"> <table cellspacing=3D"0" cellp=
+adding=3D"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r6-=
+o" style=3D"table-layout: fixed;"><tbody><tr><td class=3D"r27-i" style=3D"c=
+olor: #3b3f44; font-size: 16px; padding-left: 8px; padding-right: 8px;"> <t=
+able width=3D"100%" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" role=
+=3D"presentation"><tbody><tr><th width=3D"100%" valign=3D"top" class=3D"r28=
+-c" style=3D"font-weight: normal;"> <table cellspacing=3D"0" cellpadding=3D=
+"0" border=3D"0" role=3D"presentation" width=3D"100%" class=3D"r29-o" style=
+=3D"table-layout: fixed; width: 100%;"><tbody><tr><td align=3D"center" vali=
+gn=3D"top" class=3D"r34-i nl2go-default-textstyle" style=3D"font-family: ar=
+ial,helvetica,sans-serif; line-height: 1.5; color: #3b3f44; font-size: 16px=
+; text-align: center; word-break: break-word;"> <div><p style=3D"margin: 0;=
+"><a href=3D"https://ifgdiee.r.af.d.sendibt2.com/tr/un/fPHHsU_2mfRdsYdQQB_t=
+I48C4UGD33sw3h9ctSiF9kq1R_lvzPGdGwo4oCs4zJ-ignNCRY7-I7jGHmO1SvR2YkoFf0Un4lG=
+pBxnyore_0bSum8tG3UoTmF7WPLuWJu0LC8-2ckpGeor5ZBTKkPAF6cuoo-LQmom3Z92OLarYbD=
+v9hNXU2YCf4GKT6xWA70mZmeNJpp6X6HdGJorMyOGz73kTBjNdSG6X8zf-sT8wT0zM0jS87g11q=
+Njo2CpAu2Tm6IjtcJSJveUD5dcB6mruwtRMH-nnPhYc" target=3D"_blank" style=3D"col=
+or: #0092ff; text-decoration: underline;"><span style=3D"color: #ff5449;"><=
+u>Unsubscribe</u></span></a></p></div> </td> </tr></tbody></table></th> </t=
+r></tbody></table></td> </tr></tbody></table></th> </tr></tbody></table></t=
+d> </tr></tbody></table></td> </tr></tbody></table></td> </tr></tbody></tab=
+le></th> </tr></tbody></table></td> </tr></tbody></table></td> </tr></tbody=
+></table></td> </tr></tbody></table>
+</body></html>
+
+----_SiB-47ecf3498ccfd3ef-Part_1--
